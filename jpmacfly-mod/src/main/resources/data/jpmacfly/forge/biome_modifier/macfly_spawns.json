@@ -1,0 +1,19 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow",
+    "minecraft:savanna",
+    "minecraft:taiga",
+    "minecraft:snowy_plains",
+    "minecraft:desert",
+    "minecraft:forest"
+  ],
+  "spawners": {
+    "type": "jpmacfly:macfly",
+    "weight": 4,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}
